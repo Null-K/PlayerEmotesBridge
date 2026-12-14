@@ -1,0 +1,18 @@
+# Enable emote synchronization. Both performers and viewers need PlayerEmotes
+# with protocol 5 support and the corresponding animation assets.
+enabled: true
+# Cooldown between emotes, in ticks.
+cooldownTicks: 4
+# Allow players to join another player's emote with /emotesync <player>.
+syncEmotes: true
+# Allow two players to perform a partner emote together.
+partnerEmotes: true
+# Time in seconds before a direct invitation expires and other players can join.
+partnerRequestSeconds: 60
+# Both lists accept full IDs (playeremotes:t_pose), names in any namespace
+# (t_pose), or entire namespaces ('example:*'). They apply to emotes and
+# the animations they use.
+# Disable these emotes for everyone.
+disabledEmotes: []
+# Only players with the playeremotes.restricted permission can use these emotes.
+restrictedEmotes: []

@@ -1,0 +1,22 @@
+main: com.puddingkc.playeremotesbridge.PlayerEmotesBridge
+name: PlayerEmotesBridge
+version: '${version}'
+author: 'PuddingKC'
+api-version: '26.1'
+description: Multiplayer synchronization for PlayerEmotes protocol 5
+commands:
+  playeremotesbridge:
+    aliases: [peb]
+    usage: /<command> [status|reload]
+    permission: playeremotesbridge.admin
+permissions:
+  playeremotes.use:
+    default: true
+  playeremotes.sync:
+    default: true
+  playeremotes.partner:
+    default: true
+  playeremotes.restricted:
+    default: op
+  playeremotesbridge.admin:
+    default: op

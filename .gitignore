@@ -1,0 +1,24 @@
+# Keep the README and the files needed to build the plugin.
+*
+!/.gitignore
+!/README.md
+
+# Gradle build and wrapper
+!/build.gradle.kts
+!/settings.gradle.kts
+!/gradlew
+!/gradlew.bat
+!/gradle/
+!/gradle/wrapper/
+!/gradle/wrapper/gradle-wrapper.jar
+!/gradle/wrapper/gradle-wrapper.properties
+
+# Production sources and plugin resources
+!/src/
+!/src/main/
+!/src/main/java/
+!/src/main/java/**/
+!/src/main/java/**/*.java
+!/src/main/resources/
+!/src/main/resources/config.yml
+!/src/main/resources/plugin.yml
